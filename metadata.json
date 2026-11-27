@@ -1,0 +1,8 @@
+{
+  "name": "Veritas Prose",
+  "description": "AI text summarizer, factual accuracy scanner, inline grammar corrector, self-auditing output verifier, and vocabulary enrichment studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
